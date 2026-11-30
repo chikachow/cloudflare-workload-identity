@@ -31,7 +31,7 @@
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.8.5",
     "@tsconfig/strictest": "2.0.9",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@vitest/coverage-istanbul": "5.1.1",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
