@@ -32,12 +32,12 @@
     "@cloudflare/vitest-plugin": "1.8.5",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "24.19.4",
-    "@vitest/coverage-istanbul": "5.1.1",
+    "@vitest/coverage-istanbul": "5.1.2",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
     "typescript": "7.0.2",
     "vite": "8.4.0",
-    "vitest": "5.1.1",
+    "vitest": "5.1.2",
     "wrangler": "4.165.0"
   },
   "engines": {
