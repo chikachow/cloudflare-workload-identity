@@ -26,7 +26,7 @@
     "types:generate": "pnpm --recursive --filter './workers/*' run types:generate"
   },
   "dependencies": {
-    "jose": "6.2.18"
+    "jose": "6.2.19"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.10.0",
