@@ -29,7 +29,7 @@
     "jose": "6.3.1"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.10.3",
+    "@cloudflare/vitest-plugin": "1.11.3",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "24.19.5",
     "@vitest/coverage-istanbul": "5.1.2",
@@ -38,7 +38,7 @@
     "typescript": "7.0.2",
     "vite": "8.4.2",
     "vitest": "5.1.2",
-    "wrangler": "4.171.0"
+    "wrangler": "4.173.1"
   },
   "engines": {
     "node": "24"
